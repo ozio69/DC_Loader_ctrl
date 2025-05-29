@@ -2,7 +2,7 @@
 using System.IO.Ports;
 using System.Windows.Forms;
 using System.Drawing;
-
+// 測試 Git 是否能偵測這次變更
 namespace DCloader
 {
     public partial class Form1 : Form
